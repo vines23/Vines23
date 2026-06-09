@@ -1,5 +1,8 @@
-## Hi there 👋
-
+ Hi there 👋 I'm wachira a geopypysit based in kenya
+I'm currently working on improving my skills in geophysics data analysis,Gis and subsurface mapping 
+I'm looking to collaborate on geophysics environmental,and Gis-related projects
+I'm looking for help with advancing my programming skills in geoscience workflows
+Ask me about geophysical survey methods, fieldwork or Gis basics 
 <!--
 **vines23/Vines23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
