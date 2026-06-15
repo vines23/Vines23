@@ -1,4 +1,4 @@
- Hi there 👋 I'm wachira a geopypysit based in kenya
+ Hi there 👋 I'm wachira a geopypyhsist based in kenya
 I'm currently working on improving my skills in geophysics data analysis,Gis and subsurface mapping 
 I'm looking to collaborate on geophysics environmental,and Gis-related projects
 I'm looking for help with advancing my programming skills in geoscience workflows
